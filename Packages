@@ -87,6 +87,21 @@ MD5sum: b6110510408aad3c4b25cea17693d2d2
 SHA256: 3ef18e2f8cd43e19ae62a9dcfa57e764a40b6da56cf9ec96eee34e1e4c92b5f3
 
 Package: local.airplayreceiver
+Name: AirPlay
+Description: AirPlay 2 audio receiver for iPhone and iPad on iOS 6.
+Maintainer: AirPlay Receiver contributors
+Author: Kristian Trenskow
+Section: Networking
+Depends: firmware (>= 6.0)
+Architecture: iphoneos-arm
+Version: 2.1.28
+Installed-Size: 5272
+Filename: debs/local.airplayreceiver_2.1.28_iphoneos-arm.deb
+Size: 2786466
+MD5sum: 2aa677a0ff3bfc7a59f7fa97082ca19b
+SHA256: 04c423a8eb9708ca3b56c765fe8f69d9282843eff337ab66d4e51734c46585b6
+
+Package: local.airplayreceiver
 Name: AirPlay Receiver
 Description: AirPlay 2 audio receiver for iPhone and iPad on iOS 6.
 Maintainer: AirPlay Receiver contributors
